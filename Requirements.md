@@ -1,8 +1,9 @@
 # Requirements
-1. Polls maker for KU community.
-3. Simple to use.
-2. Be able to modify starting/ending dates.
-6. The poll should be visible only in the poll period time.
-4. Be able to edit poll answers during the poll period.
-5. Provide a good-looking poll result.
+1. The poll should be visible only in the poll period time.
+2. Poll's owner be able to modify starting/ending dates.
+3. User shall be able to edit their answers during the poll period.
+4. User shall be able to answer the poll.
+5. User shall be able to see the poll result after poll ending.
+
+
 
