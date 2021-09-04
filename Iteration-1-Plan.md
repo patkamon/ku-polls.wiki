@@ -18,7 +18,7 @@ A **web application** that has the capability to **vote answer for a question**,
 3. User be able to go through page properly
 1. User can select answers to represent his/her votes.
 2. Application collect vote and display the number of votes in each answer properly.
-5. Application show graph related to answer properly.
+5. Application show graph related to votes properly.
 4. Application has easy-to-read text.
 4. Application has background colors.
 
