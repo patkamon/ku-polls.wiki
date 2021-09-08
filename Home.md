@@ -8,6 +8,7 @@ KU-Polls provides you a lovely clean poll in simple ways, Also provides you the 
 
 # Iteration Plan
 * [[Iteration 1 Plan]] 
+* [[Iteration 2 Plan]] 
 
 # Documents
 [[Vision Statement]]  
